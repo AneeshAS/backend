@@ -14,7 +14,7 @@ on:
         options:
           - api-gateway
           - auth-service
-          - catalog-service
+          - drug-catalog-service
           - inventory-service
           - manufacturing-service
           - notification-service
